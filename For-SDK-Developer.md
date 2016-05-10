@@ -35,3 +35,30 @@ $ git push origin --tags #push the new tag to github
 ```
 ### Merge PR to master branch
 You should create PRs for this release branch. Then merge it to develop and master branch
+
+### API documentation generation
+
+API document is generated with [Jazzy](https://github.com/realm/jazzy). You can install Jazzy with [gem](https://rubygems.org/) using the following command:
+
+```bash
+$ sudo gem install jazzy
+```
+
+After installing Jazzy, you can generate API document with following command:
+
+```bash
+$ cd ThingIFSDK
+$ make doc
+```
+
+If you fails to generate API document with following error message:
+
+```bash
+/usr/local/lib/ruby/gems/2.2.0/gems/jazzy-0.5.0/lib/jazzy/sourcekitten.rb:137:in `run_sourcekitten': Unable to find an Xcode with swift version 2. (RuntimeError)
+```
+
+You need to modify ThingIFSDK/Documentation/jazzy-options.js. You should change `swift-version` according to your environment. You can check swift version of you environment with following command:
+
+```bash
+$ xcrun swift -version
+```
