@@ -20,7 +20,7 @@ $ agvtool new-version -all 1.0.0
 $ agvtool new-marketing-version 1.0.0
 ```
 
-- **change version and tag info in `ThingIFSDK.podspec`**
+- **change version in `ThingIFSDK.podspec`**
 
 - commit these above change
 
